@@ -8,17 +8,17 @@ binmode STDOUT, ':utf8';
 my $BASE = 'https://present-time-composition.eu/';
 
 my %pages = (
-  ''                                    => ['home',         'Present-Time Composition (PTC) is a method of improvisation developed by Alan Bern. By attending closely to inner impulses, improvisers learn to act in the moment together, creating meaningful musical content and form.'],
+  ''                                    => ['home',         'Present-Time Composition (PTC) is a method of improvisation created by Dr. Alan Bern. By attending closely to inner impulses, improvisers learn to act in the moment together, creating meaningful musical content and form.'],
   'about-ptc/'                          => ['about-ptc',    'What Present-Time Composition (PTC) is, how it works, and how Alan Bern began developing it in 2005.'],
   'testimonials/'                       => ['testimonies',  'Musicians and artists describe what Present-Time Composition (PTC) has meant for their work.'],
   # deep-dive is unpublished for now (kept in unpublished/deep-dive/); remove the # to bring it back
   # 'deep-dive/'                        => ['deep-dive',   'An archive of texts, videos and recordings about Present-Time Composition (PTC).'],
   'contact/'                            => ['contact',      'Get in touch about Present-Time Composition (PTC): workshops, collaborations and questions.'],
-  'past/'                               => ['past',         'Past PTC projects: Cincinnati Real-Time Composers, PTC @ Belvedere, PTC_Dance and the PTC Music Advanced Lab.'],
+  'past/'                               => ['past',         'Past PTC projects: Cincinnati Real-Time Composers, PTC_Dance and PTC_Music.'],
   'past/cincinnati-real-time-composers/'=> ['cincinnati',   'Cincinnati Real-Time Composers, the first PTC student group at the University of Cincinnati: recordings and testimonials.'],
-  'past/ptc-at-belvedere/'              => ['belvedere',    'PTC @ Belvedere: photos from Present-Time Composition with young musicians.'],
+  # 'past/ptc-at-belvedere/'              => ['belvedere',    'PTC @ Belvedere: photos from Present-Time Composition with young musicians.'],
   'past/ptc-dance/'                     => ['dance',        'PTC_Dance: Present-Time Composition for dancers and choreographers. Photos and video.'],
-  'past/ptc-music-advanced-lab/'        => ['advanced-lab', 'PTC Music Advanced Lab, a research workshop in Berlin, April 2017: photos and workshop clips.'],
+  'past/ptc-music/'                     => ['advanced-lab', 'PTC_Music: photos from the PTC_Music Advanced Lab in Berlin, April 2017, and the film PTC Music Insights (2019).'],
   'future/'                             => ['future',       'Upcoming Present-Time Composition (PTC) events and workshops.'],
   'future/ptc-erasmus-youth-exchange-2027/' => ['erasmus-2027', 'PTC Erasmus+ Youth Exchange, 18–28 February 2027 at The Other Music Academy in Weimar: ten days of improvisation and movement for musicians and vocalists aged 18–30 from Germany, Austria and Finland.'],
   # 'impressum/'                          => ['home',         'Impressum / legal notice for the present-time composition website.'],

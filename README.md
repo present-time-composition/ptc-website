@@ -27,6 +27,29 @@ To publish it again:
 2. Put the `deep-dive` link back into the about menu on every page (after "testimonies").
 3. Remove the `#` in front of the deep-dive line in `tools/meta.pl` and run it.
 
+## PTC @ Belvedere (unpublished for now)
+
+Taken off the site until the participants' photo permissions are cleared. Everything is kept
+on this computer in `unpublished/belvedere/`, in the same folders as on the site:
+the project page (`past/ptc-at-belvedere/index.html`), the 15 album photos with thumbnails
+(`images/albums/belvedere-*.jpg`), the card photo (`images/project-belvedere.jpg`) and the share
+image (`images/share/belvedere.jpg`). `docs/past/ptc-at-belvedere/` currently only forwards to the
+Past page. To publish it again:
+
+1. Copy the files from `unpublished/belvedere/` back into `docs/` (same paths; the project page
+   replaces the forwarding page).
+2. Put the card back on the Past page, after Cincinnati:
+   `<article class="project"><a href="ptc-at-belvedere/"><div class="project-photo"><img class="photo" src="../images/project-belvedere.jpg" alt="Young musicians with strings and accordion listening in a circle"></div><h2>PTC @ Belvedere</h2></a></article>`
+3. Add "Andreas Welskop" back to the Past page's photo credit, and "PTC @ Belvedere" to the Past
+   description in `tools/meta.pl`; remove the `#` in front of the Belvedere line there and run it.
+
+## PTC_Music workshop clips (unpublished for now)
+
+The 58 YouTube clips from the April 2017 workshop were taken off the PTC_Music page
+(`docs/past/ptc-music/`, formerly "PTC Music Advanced Lab" at `/past/ptc-music-advanced-lab/`, which now forwards there) while the team decides which
+to publish. The whole section is kept in `unpublished/ptc-music/workshop-clips.html`; to bring
+clips back, paste the section (or a shortened list) in place of the comment after the Video section.
+
 ## Impressum and Datenschutz
 
 - **Impressum:** every "Impressum" link goes to OMA's page, https://othermusicacademy.eu/kontakt/.
