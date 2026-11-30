@@ -439,6 +439,15 @@ main > :last-child:not(.contact-band) { padding-bottom: 0; }
 .footer-bottom .credits { color: #6b6b67; }
 .footer-bottom .credits a { color: inherit; }
 
+/* About PTC, "Alan Bern & PTC": heading, a wide landscape photo band across the page,
+   then the text in two columns (desktop). Phones: heading, text, then the whole photo (see Mobile). */
+.alan { display: grid; grid-template-columns: 1fr; grid-template-areas: "head" "media" "text"; }
+.alan .alan-head { grid-area: head; }
+.alan .alan-media { grid-area: media; overflow: hidden; background: #dcdcd8; aspect-ratio: 21 / 8; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.alan .alan-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 55% 30%; }
+.alan .alan-text { grid-area: text; column-count: 2; column-gap: 4.5vw; }
+.alan .alan-text p { break-inside: avoid; margin-top: 0; }
+
 /* Mobile */
 @media (max-width: 760px) {
   /* Slightly wider side margins on phones (about 20px instead of 15px on a typical phone) */
@@ -450,6 +459,11 @@ main > :last-child:not(.contact-band) { padding-bottom: 0; }
   .split { grid-template-columns: 1fr; row-gap: 2rem; }
   .split .media { aspect-ratio: 4 / 5; }
   .split .media, .split.media-right .media { order: 2; }   /* photos come after their text on phones */
+  /* Alan Bern section on phones: heading, text in one column, then the whole landscape photo */
+  .alan { grid-template-areas: "head" "text" "media"; row-gap: 0; }
+  .alan .alan-media { aspect-ratio: 3 / 2; margin: 2rem 0 0; }
+  .alan .alan-media img { object-position: 50% 50%; }
+  .alan .alan-text { column-count: 1; }
   .split.tall .media,
   .split.tall .media.full-photo { width: 100%; aspect-ratio: 4 / 5; }   /* cellist same size as the others */
   .testimony { grid-template-columns: 1fr; row-gap: 1rem; }
