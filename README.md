@@ -17,15 +17,20 @@ at https://present-time-composition.eu (domain and email at all-inkl, KAS accoun
 ## Deep-dive page (unpublished for now)
 
 The deep-dive page is taken off the site while its contents are reviewed. It is kept
-on this computer in `unpublished/deep-dive/` (index.html plus four PDFs), which is not
-uploaded to GitHub. Ilana Reynolds' lab notes (`ptc-music-dance-lab-notes-2017.pdf`) are
-also hidden from the PTC Dance page; the page code marks where their Texts section was.
-To publish it again:
+on this computer in `unpublished/deep-dive/` (index.html, four PDFs in `files/`, and its
+banner, video still and share image in `images/`), which is not uploaded to GitHub.
+Ilana Reynolds' lab notes (`ptc-music-dance-lab-notes-2017.pdf`) are also hidden from the
+PTC_Dance page; the page code marks where their Texts section was. The Cincinnati recording
+it plays is at `docs/audio/` (shared with the Cincinnati page). To publish it again:
 
-1. Move `unpublished/deep-dive/index.html` back to `docs/deep-dive/index.html`, and the
-   PDFs back into `docs/deep-dive/files/`.
-2. Put the `deep-dive` link back into the about menu on every page (after "testimonies").
+1. Move `unpublished/deep-dive/index.html` to `docs/deep-dive/index.html`, the PDFs to
+   `docs/deep-dive/files/`, and `images/deep-dive.jpg`, `images/video-weimar-2011.jpg` and
+   `images/share/deep-dive.jpg` to the same paths under `docs/images/`.
+2. Put the `deep-dive` link back into the about menu on every page (after "testimonials").
 3. Remove the `#` in front of the deep-dive line in `tools/meta.pl` and run it.
+4. If the YouTube video comes back, put the YouTube parts of the privacy policy back
+   (kept in `unpublished/privacy-youtube.html`, with instructions).
+5. Set the page's `?v=` numbers to the current ones used on the other pages.
 
 ## PTC @ Belvedere (unpublished for now)
 

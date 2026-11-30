@@ -33,7 +33,14 @@
         message: f.message.value.trim()
       })
     })
-      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok && d.success, d: d }; }); })
+      .then(function (r) {
+        // The service answered. If its reply isn't JSON (e.g. an error page during an outage),
+        // treat it as a failed send, not as a connection problem.
+        return r.json().then(
+          function (d) { return { ok: r.ok && d.success, d: d }; },
+          function () { return { ok: false }; }
+        );
+      })
       .then(function (res) {
         if (res.ok) {
           form.reset();
