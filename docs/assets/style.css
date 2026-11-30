@@ -108,8 +108,8 @@ a { color: inherit; }
 main > .split:first-child { padding-top: clamp(2rem, 5vw, 4.5rem); }
 .home-top + main > .split:first-child { padding-top: 0; }   /* home: the photo above already gives the space */
 
-/* Whole photo at its own 2:3 shape, same height as the others, so narrower (cellist) */
-.split.tall .media.full-photo { width: 80%; aspect-ratio: 2 / 3; }
+/* Whole photo at its own 2:3 shape (cellist, uncropped), filling the full column width */
+.split.tall .media.full-photo { width: 100%; aspect-ratio: 2 / 3; }
 
 /* Text-only section: heading on the left, text on the right (same columns as the photo sections) */
 .text-section { display: grid; grid-template-columns: 1fr 1fr; column-gap: 4.5vw; align-items: start; }
